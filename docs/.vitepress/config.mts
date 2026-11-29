@@ -11,7 +11,7 @@ const RELEASES_URL = `${REPO_URL}/releases`;
 export default defineConfig({
   lang: 'zh-CN',
   title: 'XZFplayer',
-  description: 'OSR2+ / SR6 全能桌面同步工作台 — 浅紫 MFP 热力图 · AI 定轴与四引擎生成 · 六轴衍生',
+  description: 'OSR2+ / SR6 全能桌面交互工作台 — 色块化+折线热力图 · 免脚本简洁控制 · AI 小酒馆 · 内置多脚本方案 · 调试台与六轴同步',
   base: `/${REPO_NAME}/`,
   lastUpdated: false,
   cleanUrls: true,
