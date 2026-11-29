@@ -1,0 +1,13 @@
+node_modules/
+docs/.vitepress/cache/
+docs/.vitepress/dist/
+.DS_Store
+Thumbs.db
+
+# 仅本地保留的操作清单与大型打包产物（大安装包请走 GitHub Releases 上传）
+发版上云指南.md
+*.zip
+*.7z
+*.exe
+*.pem
+*.key
