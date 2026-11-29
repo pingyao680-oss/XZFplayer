@@ -10,7 +10,7 @@ hero:
     alt: XZFplayer Logo
   actions:
     - theme: brand
-      text: 下载最新版 v1.15.0
+      text: 下载最新版 v1.5.0
       link: /download
     - theme: alt
       text: 全部功能与教程
